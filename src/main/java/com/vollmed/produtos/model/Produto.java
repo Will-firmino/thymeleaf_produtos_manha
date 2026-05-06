@@ -1,19 +1,8 @@
 package com.vollmed.produtos.model;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
-import lombok.AllArgsConstructor;
-import lombok.EqualsAndHashCode;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import jakarta.persistence.*;
+import lombok.*;
 
-
-
-// construtor recebendo nome e preco
 @Getter
 @Setter
 @AllArgsConstructor
@@ -29,7 +18,7 @@ public class Produto {
 
     private String nome;
     private Double preco;
-    
+
     public Produto(String nome, Double preco) {
         this.nome = nome;
         this.preco = preco;
