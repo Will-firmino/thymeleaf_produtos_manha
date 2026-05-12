@@ -36,7 +36,7 @@ public class ProdutoController {
     @PostMapping("/cadastro") // Acontece quando o botão for clicado
     public String cadastrarProdutos(Produto produto) {
         repository.save(produto);
-        return "/";
+        return "redirect:/";
     }
 
 
